@@ -36,3 +36,7 @@ Validate an agent card JSON file:
 ```bash
 python -m a2a_agent_card validate /path/to/agent-card.json
 ```
+
+## Agent skill
+
+`skill/a2a-agent-card/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. It lets an agent validate and build Agent Cards with a single standard-library script (`scripts/a2a_agent_card.py`), without installing this package. Copy the folder into your agent's skills directory.
